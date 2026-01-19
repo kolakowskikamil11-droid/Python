@@ -2,7 +2,6 @@ import tkinter as tk
 
 def depositar():
 
-
     depo_page = tk.Toplevel(menu)
     depo_page.geometry("700x500")
 
@@ -107,28 +106,16 @@ def prestamo():
 
     pedir_prestamo.bind("<Return>", renting)
 
-
-
 def close_window(frame):
 
     close_page = tk.Button(frame, text="Close X", font=("Verdana", 20, "bold"),
                            command=lambda: [menu.deiconify(),frame.destroy()])
     close_page.place(relx=0.7, rely=0.5)
 
-
-
-
-
-
-
-
-
-
 menu = tk.Tk()
 menu.geometry("700x500")
 menu.title("CUENTA BANCARIA")
 saldo , prestado = 1300 , 0
-
 
 # Menú principal
 
@@ -154,7 +141,5 @@ sal = tk.Button(menu, text="3-Salir",font=("Arial", 10, "bold"),width=18,command
 sal.place(x=100, y=300)
 
 menu.mainloop()
-
-
 
 
